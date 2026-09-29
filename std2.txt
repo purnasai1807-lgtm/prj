@@ -1,0 +1,6 @@
+Python
+Java
+Data Structures
+Database Management Systems
+Operating Systems
+Computer Networks
